@@ -161,19 +161,6 @@ Total Students: 4
 
 ---
 
-## GitHub Upload Commands
-
-To initialize a local repository and push this project to GitHub:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit - SWYNEX Java Fundamentals Application"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-```
-
 ---
 
 ## Internship Information
