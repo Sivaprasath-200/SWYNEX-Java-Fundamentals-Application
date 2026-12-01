@@ -160,11 +160,3 @@ Total Students: 4
 - Add unit tests with JUnit 5.
 
 ---
-
----
-
-## Internship Information
-
-- **Organization:** SWYNEX Technologies
-- **Role:** Java Developer Intern
-- **Task:** Task 1 – Core Java Fundamentals Console Application
